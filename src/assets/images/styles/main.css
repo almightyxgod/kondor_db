@@ -1,0 +1,82 @@
+/* Глобальные стили */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Verdana', 'Arial', 'Helvetica', sans-serif;
+  font-size: 10pt;
+  background: #e0ebf6;
+  color: #000;
+  line-height: 1.4;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Стили таблиц как в оригинальном проекте */
+table {
+  border-collapse: collapse;
+  font-size: 8pt;
+  border: 1px double black;
+}
+
+td, th {
+  padding: 5px;
+  border: 1px solid #dddddd;
+}
+
+/* Стили форм */
+input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  border: 1px solid #ccc;
+  padding: 4px 6px;
+  border-radius: 3px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: white;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+/* Утилитарные классы */
+.loading {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-style: italic;
+}
+
+.error {
+  color: #d63031;
+  background: #ffeaa7;
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.success {
+  color: #00b894;
+  background: #55efc4;
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
